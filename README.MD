@@ -1,8 +1,20 @@
-<p align="center"><a href="https://xugaoyi.com/" target="_blank" rel="noopener noreferrer"><img width="180" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20200409124835.png" alt="logo"></a></p>
+# DNS 解锁使用文档
 
+专业 AI 与海外流媒体 DNS 解锁服务使用文档，涵盖个人配置、团队/面板配置、软路由配置、解锁验证与常用分流域名规则。
 
-<h2 align="center">vuepress-theme-vdoing</h2>
+- 官网：[https://nfdns.top/](https://nfdns.top/)
+- 在线文档：[https://doc.nfdns.top/](https://doc.nfdns.top/)
+- Telegram 讨论组：[https://t.me/nfdns](https://t.me/nfdns)
 
-[在线文档(国内源)](https://doc.xugaoyi.com/)
+## 本地开发
 
-[主题仓库](https://github.com/xugaoyi/vuepress-theme-vdoing)
+```bash
+npm install
+npm run dev
+```
+
+## 构建静态页面
+
+```bash
+npm run build
+```
