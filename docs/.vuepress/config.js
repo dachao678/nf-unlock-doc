@@ -10,8 +10,8 @@ module.exports = {
   // base: '/', // 默认'/'。如果你想将你的网站部署到如 https://foo.github.io/bar/，那么 base 应该被设置成 "/bar/",（否则页面将失去样式等文件）
   head: [
     // 注入到页面<head> 中的标签，格式[tagName, { attrName: attrValue }, innerHTML?]
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/img/logo.svg' }],
-    ['link', { rel: 'icon', href: '/img/favicon.ico' }], //favicons，资源放在public文件夹
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/img/logo.svg?v=2' }],
+    ['link', { rel: 'icon', href: '/img/favicon.ico?v=2' }], //favicons，资源放在public文件夹
     ['meta', { name: 'keywords', content: 'DNS解锁,ChatGPT解锁,AI服务解锁,流媒体解锁,Claude解锁,Gemini解锁,Xray,V2ray,sing-box' }],
     ['meta', { name: 'theme-color', content: '#6d28d9' }] // 移动浏览器主题颜色
   ],
